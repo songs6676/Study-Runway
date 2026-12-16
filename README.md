@@ -1,24 +1,26 @@
 # Study Runway
 
-把课程、书籍、练习和项目排进同一张学习计划。给出每天能用的时间，系统会结合先修关系、进度和截止日期，列出今天要读哪一节、做哪项练习。
+A local study planner for courses, books, exercises, and projects. Tell it how much time you have each day. It uses prerequisites, progress, and deadlines to pick today’s reading and practice.
 
-> **已停用** · 仍可在本地运行。总览里的「期末前课程覆盖」沿用 2026 年 6 月 15 日的目标日期。
+> **Archived.** The app still runs locally. The dashboard’s exam planner uses a fixed target date of June 15, 2026.
 
-## 本地运行
+## Run locally
 
-安装 Node.js 和 npm 后，在仓库根目录运行以下命令，打开终端显示的地址。
+With Node.js and npm installed, run these commands from the repository root.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-## 从哪里开始
+Open the address printed in the terminal. The interface is in Chinese.
 
-- **学习库**　添加课程、书籍或项目，拆成章节和里程碑。
-- **今日任务**　按计划学习，记录实际用时。完成一个单元后再手动勾选。
-- **周计划**　查看接下来两周的安排。某天没空，可以挪动任务或调整当天的学习时间。
+## Plan your week
 
-进度保存在浏览器的 `localStorage` 中。要找回原有进度，请用同一浏览器和原来的地址、端口访问。清除站点数据会删除记录。
+- **Library.** Add courses, books, or projects and break them into chapters or milestones.
+- **Today.** Log the time you spend on each task. Mark a unit complete when you finish it.
+- **Weekly plan.** Review the next two weeks. Move tasks or adjust your available time when plans change.
 
-[排课算法](src/scheduling/scheduleEngine.ts) · [计划存储](src/planner/plannerStorage.ts) · [设计决策](DECISIONS.md)
+Progress lives in your browser’s `localStorage`. Use the same browser, address, and port to return to your plan. Clearing site data deletes your records.
+
+[Scheduling engine](src/scheduling/scheduleEngine.ts) · [Plan storage](src/planner/plannerStorage.ts) · [Design decisions](DECISIONS.md)
